@@ -1,0 +1,269 @@
+[
+  {
+    "name": "City Care Hospital",
+    "city": "Delhi",
+    "beds": 30,
+    "icu": 30,
+    "ventilators": 30,
+    "specialties": [
+      "Cardiology",
+      "Emergency"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=City+Care+Hospital+Delhi&output=embed",
+    "image": "https://img.freepik.com/premium-photo/strong-set-lungs-you-have-there-shot-young-doctor-examining-her-patient-with-stethoscope_590464-8282.jpg?w=2000"
+  },
+  {
+    "name": "GreenLife Medical Center",
+    "city": "Mumbai",
+    "beds": 56,
+    "icu": 25,
+    "ventilators": 45,
+    "specialties": [
+      "General Medicine"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=GreenLife+Medical+Center+Mumbai&output=embed",
+    "image": "https://ncmedsoc.org/wp-content/uploads/2022/08/doctor-and-patient.jpg"
+  },
+  {
+    "name": "Apollo Hospital",
+    "city": "Delhi",
+    "beds": 30,
+    "icu": 25,
+    "ventilators": 25,
+    "specialties": [
+      "Cardiology",
+      "ICU"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Apollo+Hospital+Delhi&output=embed",
+    "image": "https://www.aamc.org/sites/default/files/styles/scale_and_crop_1200_x_666/public/d/1/3-hospitalist_patient-story.jpg__992x558_q85_crop-smart_subsampling-2_upscale.jpg?itok=HL_cR-BT"
+  },
+  {
+    "name": "Max Super Specialty Hospital",
+    "city": "Delhi",
+    "beds": 25,
+    "icu": 30,
+    "ventilators": 30,
+    "specialties": [
+      "Neurology",
+      "ICU",
+      "Cardiology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Max+Hospital+Delhi&output=embed",
+    "image": "https://blog.amopportunities.org/wp-content/uploads/2020/02/patient-communication.jpg"
+  },
+  {
+    "name": "Fortis Healthcare",
+    "city": "Mumbai",
+    "beds": 52,
+    "icu": 3,
+    "ventilators": 4,
+    "specialties": [
+      "Orthopedics",
+      "Cardiology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Fortis+Hospital+Mumbai&output=embed",
+    "image": "https://images.healthshots.com/healthshots/en/uploads/2022/06/29194216/doctor-patient.jpg"
+  },
+  {
+    "name": "Nanavati Max Hospital",
+    "city": "Mumbai",
+    "beds": 69,
+    "icu": 13,
+    "ventilators": 7,
+    "specialties": [
+      "Emergency",
+      "ICU",
+      "Pulmonology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Nanavati+Hospital+Mumbai&output=embed",
+    "image": "https://www.jeffersonhealth.org/content/dam/health2021/images/photos/stock/people/clinical/doctor-surgery-patient.jpg"
+  },
+  {
+    "name": "Sankara Eye Hospital",
+    "city": "Bangalore",
+    "beds": 19,
+    "icu": 2,
+    "ventilators": 0,
+    "specialties": [
+      "Ophthalmology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Sankara+Eye+Hospital+Bangalore&output=embed",
+    "image": "https://static.vecteezy.com/system/resources/previews/022/826/159/non_2x/young-woman-doctor-or-gp-in-white-medical-uniform-consult-male-patient-in-private-hospital-female-therapist-speak-talk-with-man-client-on-consultation-in-clinic-photo.jpg"
+  },
+  {
+    "name": "Manipal Hospital",
+    "city": "Bangalore",
+    "beds": 80,
+    "icu": 16,
+    "ventilators": 7,
+    "specialties": [
+      "Cardiology",
+      "Neurology",
+      "Emergency"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Manipal+Hospital+Bangalore&output=embed",
+    "image": "https://aquinahealth.com/wp-content/uploads/2018/09/Pulse_91918.jpeg"
+  },
+  {
+    "name": "KIMS Hospital",
+    "city": "Hyderabad",
+    "beds": 89,
+    "icu": 19,
+    "ventilators": 12,
+    "specialties": [
+      "General Surgery",
+      "ICU",
+      "Emergency"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=KIMS+Hospital+Hyderabad&output=embed",
+    "image": "https://img.freepik.com/premium-photo/indian-doctor-with-patient-hospital-clinic_466689-96541.jpg?w=2000"
+  },
+  {
+    "name": "Rainbow Children's Hospital",
+    "city": "Hyderabad",
+    "beds": 25,
+    "icu": 25,
+    "ventilators": 25,
+    "specialties": [
+      "Pediatrics",
+      "Neonatal Care"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Rainbow+Hospital+Hyderabad&output=embed",
+    "image": "https://welkinhealth.com/wp-content/uploads/2019/08/wh-blog-mastering-the-doctor-patient-relationship.jpg"
+  },
+  {
+    "name": "AIIMS Hospital",
+    "city": "Delhi",
+    "beds": 99,
+    "icu": 22,
+    "ventilators": 12,
+    "specialties": [
+      "Cardiology",
+      "Neurology",
+      "Surgery"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=AIIMS+Hospital+Delhi&output=embed",
+    "image": "https://community.thriveglobal.com/wp-content/uploads/2019/08/doctor-patient.jpg"
+  },
+  {
+    "name": "Narayana Health",
+    "city": "Bangalore",
+    "beds": 86,
+    "icu": 8,
+    "ventilators": 2,
+    "specialties": [
+      "Heart Surgery",
+      "Cancer",
+      "ICU"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Narayana+Health+Bangalore&output=embed",
+    "image": "https://as2.ftcdn.net/v2/jpg/01/03/72/93/1000_F_103729376_QE8y6FP10JyGc4kk8e2yIqrFRa921IqI.jpg"
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "city": "Pune",
+    "beds": 60,
+    "icu": 5,
+    "ventilators": 3,
+    "specialties": [
+      "Orthopedics",
+      "Internal Medicine"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Columbia+Asia+Hospital+Pune&output=embed",
+    "image": "https://st3.depositphotos.com/1518767/13994/i/1600/depositphotos_139944272-stock-photo-doctors-talking-to-patient-in.jpg"
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "city": "Pune",
+    "beds": 61,
+    "icu": 9,
+    "ventilators": 4,
+    "specialties": [
+      "General Medicine",
+      "Cardiology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Ruby+Hall+Clinic+Pune&output=embed",
+    "image": "https://www.sermo.com/wp-content/uploads/2022/05/doctor-patient-img-1-copy-3.png"
+  },
+  {
+    "name": "Kokilaben Dhirubhai Ambani Hospital",
+    "city": "Mumbai",
+    "beds": 102,
+    "icu": 18,
+    "ventilators": 14,
+    "specialties": [
+      "Cancer",
+      "ICU",
+      "Neurology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Kokilaben+Hospital+Mumbai&output=embed",
+    "image": "https://c8.alamy.com/comp/D465GA/portrait-of-doctor-with-patient-in-background-D465GA.jpg"
+  },
+  {
+    "name": "AMRI Hospital",
+    "city": "Kolkata",
+    "beds": 82,
+    "icu": 6,
+    "ventilators": 7,
+    "specialties": [
+      "General Medicine",
+      "Pulmonology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=AMRI+Hospital+Kolkata&output=embed",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.dNpg0LiD410ROsXNSudfRQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Peerless Hospital",
+    "city": "Kolkata",
+    "beds": 23,
+    "icu": 2,
+    "ventilators": 4,
+    "specialties": [
+      "Cardiology",
+      "ICU"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Peerless+Hospital+Kolkata&output=embed",
+    "image": "https://c8.alamy.com/comp/2GGC20Y/happy-indian-doctor-consulting-female-older-patient-in-hospital-vertical-2GGC20Y.jpg"
+  },
+  {
+    "name": "Christian Medical College",
+    "city": "Vellore",
+    "beds": 117,
+    "icu": 20,
+    "ventilators": 7,
+    "specialties": [
+      "Surgery",
+      "Cardiology",
+      "Oncology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Christian+Medical+College+Vellore&output=embed",
+    "image": "https://thumbs.dreamstime.com/z/doctor-taking-care-patient-hospital-room-54250309.jpg"
+  },
+  {
+    "name": "Sahyadri Hospital",
+    "city": "Pune",
+    "beds": 50,
+    "icu": 5,
+    "ventilators": 2,
+    "specialties": [
+      "Cardiology",
+      "Gastroenterology"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Sahyadri+Hospital+Pune&output=embed",
+    "image": "https://thumbs.dreamstime.com/z/people-hospital-doctor-happy-patient-clinic-medical-help-young-nurse-professional-aged-man-126436273.jpg"
+  },
+  {
+    "name": "Medanta Medicity",
+    "city": "Gurgaon",
+    "beds": 151,
+    "icu": 29,
+    "ventilators": 19,
+    "specialties": [
+      "Cardiology",
+      "Cancer",
+      "Surgery"
+    ],
+    "mapUrl": "https://maps.google.com/maps?q=Medanta+Hospital+Gurgaon&output=embed",
+    "image": "https://thumbs.dreamstime.com/z/male-female-doctor-treating-patient-hospital-examining-sick-stethoscope-analyzing-reports-166516502.jpg"
+  }
+]
